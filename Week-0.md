@@ -59,9 +59,14 @@ Add path/loaction Inside the head tag at the end
 
 ## Thinking like a programmer
 
-### variabele 
+## variabele 
 let; later aanpasbaar
 const; niet aanpasbaar de referentie naar is niet aanpasbaar
+variable (value) types
+numbers
+booleans
+strings
+arrays - object with multi values
 
 ### Functions
 function name function() {
@@ -77,7 +82,7 @@ curly brackets
 * vermenigvuldig 
 / verdelen
  
-**Compound assignment **
+**Compound assignment lalala**
 =
 
 **Comparison**
@@ -130,6 +135,7 @@ te herkenen aan .
 **properties**
 -basically variables stored inside objects
 
+## Errors
 
 
 
