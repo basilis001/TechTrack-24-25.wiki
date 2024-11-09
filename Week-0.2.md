@@ -155,15 +155,27 @@ nameFunction()
 > groter dan
 
 
-### Strings
+## Strings
 represent text
-' ' / " " 
+inside ' ' / " " 
 
 
-**template literals**
-join strings together 
-embed var or expression in them
-` ` 
+### **template literals**
+
+**embed var or expression in them**
+inside ${ }
+const name = "Chris";
+const greeting = `Hello, ${name}`;
+console.log(greeting); // "Hello, Chris"
+
+**join strings together** 
+inside ` ` 
+const one = "Hello, ";
+const two = "how are you?";
+const joined = `${one}${two}`;
+console.log(joined); // "Hello, how are you?"
+
+
 
 ### Conditionals
 runs code selectively depending on it's condition
@@ -192,7 +204,48 @@ get each item in an array to run script on
 
 
 
-## Errors
+# Maths
+Js has a full set of math functions
+
+Types of number
+integer - volledig
+floating point numbers - met decimalen
+
+### Numbers 
+value typed without qoutes
+object
+
+**useful methods**
+toFixed() - round to a fixed number of decimal places; place amount inside haakjes
+Number() - constructor to convert string type to number type (sometimes a number is stored in a string and you can't do maths with it). Place the variabel/objects that needs converting inside haakjes
+
+### Operators
+
+**Arithmetic**
++ toevoegen
+- onttrekken
+* vermenigvuldig 
+/ verdelen
+% modulo - geeft het overgebleven aantal van het integere aantal dat het in de ander past 
+** exponent - vermenigvuldigt zich met zichzelf keer het exponente nummer
+
+_Wiskundige regels moeten worden toegepast bij gebruik_
+
+### Increment and decrement operators
+Can only be put on a variable(the container) not a number
+++ increase by 1
+-- decrease by 1
+if in front of variable it gives the increase immediately
+if after it wil first give original value then value with increase
+
+### Assignment Operators
+assign value to a variable 
++= variabel plus waarde (x=x+nieuwewaarde; x=2, x+=6: x=2+6)
+-= variabel min waarde
+*= variabel vermenigvuldigt met waarde
+/= variabel verdeeld over waarde
+
+
 
 
 
