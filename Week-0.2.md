@@ -162,6 +162,8 @@ inside ' ' / " "
 
 ### **template literals**
 
+respect line breaks in source code
+
 **embed var or expression in them**
 inside ${ }
 const name = "Chris";
