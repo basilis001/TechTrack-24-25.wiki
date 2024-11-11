@@ -158,6 +158,7 @@ nameFunction()
 ## Strings
 represent text
 inside ' ' / " " 
+line break code: /n
 
 
 ### **template literals**
@@ -246,6 +247,8 @@ assign value to a variable
 -= variabel min waarde
 *= variabel vermenigvuldigt met waarde
 /= variabel verdeeld over waarde
+
+
 
 
 
