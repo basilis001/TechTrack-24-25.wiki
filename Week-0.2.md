@@ -55,17 +55,17 @@ Add path/location inside the head tag at the end
 <script type="module" src="script.js"></script>
 
 
-# Thinking like a programmer
+## Thinking like a programmer
 To think like a programmer means to know how to apply the syntax to solve problems. This requires a mixture of **hard work**, **experience** with the programming syntax, and **practice** — plus a bit of **_creativity_**. The more you code, the better you'll get at it.
 
 1) looking at descriptions of what your program needs to do 2) what code features are needed to achieve those things 3)how to make them work together.
 
 
-## Variabele 
+# Variabele 
 naam container voor een waarde
 In de taal hebben we het altijd over "de waarde" van een variabele
 
-Containers types
+**Containers types**
 **let**; (container en)waarde is (later) aanpasbaar
 **const**; (container)waarde niet aanpasbaar
 **var**; oud en error prone
@@ -79,7 +79,7 @@ waarde aangeven: naamVariabele = waarde;
 
 kort: let/const naamVariabele = waarde;
 
-**Constante**
+## **Constante**
 Een constante moet gelijk geïnitialiseerd worden als deze gedeclareerd is
 const naamVariabele = waarde;
 
@@ -89,27 +89,26 @@ _**De verwijzing(waarde) blijft altijd hetzelfde**_
 Gebruik altijd const tenzij het niet kan. Pak dan let.(waarde moer veranderd worden)
 
 
-### **Variable (value) types**
+## **Variable (value) types**
 Waardes in de containers
-
 Typeof - Operator to get data type
+
 **Numbers **
-integer 
-decimal
-floats
+* integer 
+* decimal
+* floats
 
 **Booleans**
- test a condition
-true/false, operators
+* test a condition
+* true/false, operators
 
 **Strings**
- text
+* text
+* inside ""/''/
 
 **Arrays**
-te herkenen aan[ ]
-One object with multiple values
-acces them by location 
-naamVariabele[locatie obv indexwaarde];
+One object with [multiple values]
+Acces them: naamVariabele[locatie obv indexwaarde];
 indexed: 0
 
 **Objects**
@@ -119,26 +118,26 @@ Retrieve data: naamVariabele.propertieName
 vb:
 let dog = { name: "Spot", breed: "Dalmatian" };
 
-**methods**
+### **methods**
 -functions stored inside objects
 
-**properties**
+### **properties**
 -basically variables stored inside objects
 
-## Functions
+# Functions
 reusable block code
 keyword: function
 te herkenen aan curly brackets
 
-**Functies maken**
+### **Functies maken**
 function nameFunction() {
  code function};
 
-**Functies aanroepen**
+### **Functies aanroepen**
 nameFunction()
 
 
-### Operators
+# Operators
 **Arithmetic**
 + toevoegen
 - onttrekken
@@ -155,15 +154,15 @@ nameFunction()
 > groter dan
 
 
-## Strings
+# Strings
 represent text
 inside ' ' / " " 
 line break code: /n
-
+**join strings together** 
+with +
 
 ### **template literals**
-
-respect line breaks in source code
+respects line breaks in source code
 
 **embed var or expression in them**
 inside ${ }
@@ -178,13 +177,73 @@ const two = "how are you?";
 const joined = `${one}${two}`;
 console.log(joined); // "Hello, how are you?"
 
-
+### Convert
+Number() - converts to a number is possible
+String() - converts to a string
 
 ### Conditionals
 runs code selectively depending on it's condition
 true/ false
 
-### Events
+### String Methods
+**length property**
+naamVariabele.length;  - find the length of a string 
+
+**Get specific string character**
+naamVariabele[indexlocatie]
+
+**Get end of string**
+length-1 methode
+naamVariabele[indexlocatie-1]
+
+**Does string contain substring**
+includes() - one parameter use with conditional if statement; 
+returns true/false statement
+
+**does string start or begin with substring**
+use with conditional statement methods
+startsWith() 
+endsWith()
+
+
+**Find position**
+indexOf() method - uses two parameter; substring and startindex(optional)
+returns; index of first (from startingpoint if put in) occurrence or -1 if not found
+object.indexOf(position+startpoint);
+
+**Extract substring from string**
+slice() methode - pass with startpoint and after endpoint(optional)
+object.slice(startindex, endindex));
+
+**Change Case**
+toLowerCase()
+toUpperCase()
+
+**Update parts of string**
+replace method 
+returns a new string
+initialise the string again (let) or update in new string (const)
+
+# Arrays
+Like a list
+One object with [multiple values]
+You can acces and use values within to change the list or get other output
+w/o we'd have to store each value in a different variable
+
+**Stored **
+in between brackets and seperated by comma's [, , ,]
+different values types
+mix and match
+multidimensional array - array inside an array
+
+**Acces**
+naamVariabele[indexlocatie]
+naamVariabele[indexlocatiehoofd][indexlocatiesub]
+**Modify**
+naamVariabele[indexlocatie]=value
+
+
+## Events
 
 Things that happen in the browser
 catalyst for performing in reponse to
@@ -248,7 +307,10 @@ assign value to a variable
 *= variabel vermenigvuldigt met waarde
 /= variabel verdeeld over waarde
 
-
+ARRAYS
+acces them by location 
+naamVariabele[locatie obv indexwaarde];
+indexed: 0
 
 
 
