@@ -1,4 +1,6 @@
 # What is JavaScript
+
+***
 JS - scripting of progammeertaal voor complexe dynamische features on web pages
 
 **Functional JS:**
