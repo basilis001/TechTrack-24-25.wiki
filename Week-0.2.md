@@ -29,7 +29,7 @@ it is transformed into another form before they are run by the computer
 
 ### Server- vs Client side
 
-**Client side **
+**Client side**
 - run on the user's computer
 - the page's client-side code is downloaded, then run and displayed by the browser.
 
@@ -42,17 +42,17 @@ _JS can be both_
 
 ### Dynamic code
 ability to update a code with new information and cirmustances     
-**server side** --> new content pulled from database
+**server side** --> new content pulled from database    
 **client side** --> new content inside browser (new html css etc)
 
 ## Adding JavaScript
 **Internal**
- inside script tag of your HTML inside and at the bottom of the body tag
+inside script tag of your HTML inside and at the bottom of the body tag    
 
 
-**External**
-create a .js file
-Add path/location inside the head tag at the end
+**External**    
+create a .js file    
+Add path/location inside the head tag at the end    
 <script type="module" src="script.js"></script>
 
 
