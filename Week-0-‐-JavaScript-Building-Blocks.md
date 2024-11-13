@@ -6,11 +6,11 @@ most common conditional statement
 We start with a choice, the result of that choice is the condition and the outcome is the code it runs.
 We start with a choice, the result of said choice made is the code it runs the return it the outcome    
 Condition uses comparison operators > returns true/false    
-> if (condition) {
->   /* code to run if condition is true */
-> } else {
->   /* run some other code instead */
-> }
+> if (condition) {    
+>   /* code to run if condition is true */    
+> } else {    
+>   /* run some other code instead */    
+> }    
 Because the second block has no condition **_it wil always run_**     
 
 
@@ -22,15 +22,14 @@ If you want an exhaust option end with else statement that will always run
     
 Any value that is not false, undefined, null, 0, NaN, or an empty string ('') actually returns true when tested as a conditional statement. Therefore the condition can also be for the value to just to exist.     Alles waar geen false + uitkomt is automatisch true wanneer deze getest wordt, met deze reden kan je de conditie meegeven dat een waarde alleen hoeft te bestaan. Een variabel hoeft dus alleen een waarde te hebben. Zolang een variabel een waarde heeft komt er true uit
 
-> let shoppingDone = false;
-> let childsAllowance;
-
-> // We don't need to explicitly specify 'shoppingDone === true'
-> if (shoppingDone) {
->   childsAllowance = 10;
-> } else {
->   childsAllowance = 5;
-> }
+> let shoppingDone = false;    
+> let childsAllowance;    
+> // We don't need to explicitly specify 'shoppingDone === true'    
+> if (shoppingDone) {    
+>   childsAllowance = 10;    
+> } else {    
+>   childsAllowance = 5;    
+> }    
 Notabene; het variabel heeft geen value van false(boolean) the hebben. Elke andere value voldoet.
 
 ### Nesten
@@ -51,38 +50,113 @@ Alle operators kunnen gecombineerd worden
 * || — OR; zorgt ervoor dat je meerdere condities aan een statement kan meegeven waarvan minstens een waar moet zijn zodat de conditie behaalt word (true)
 * ! - NOT; tegenwerken van een expression
 
-> if (!(iceCreamVanOutside || houseStatus === "on fire")) {
->   console.log("Probably should just stay in then.");
-> } else {
->   console.log("You should leave the house quickly.");
-> }
-> In this snippet, if the OR statement returns true, the NOT operator will negate it so that the overall expression returns false.
+> if (!(iceCreamVanOutside || houseStatus === "on fire")) {    
+>   console.log("Probably should just stay in then.");    
+> } else {    
+>   console.log("You should leave the house quickly.");    
+> }    
+> In this snippet, if the OR statement returns true, the NOT operator will negate it so that the  overall expression returns false.
+
+### Ternary
+* ? - test and returns different values if it's true or false        
+condition ? run this code : run this code instead;    
+const greeting = isBirthday //condition   
+  ? "Happy birthday Mrs. Smith — we hope you have a great day!" //value true run this   
+  : "Good morning Mrs. Smith.";  //value false run this
+
+**Example**       
+const select = document.querySelector("select");    
+const html = document.querySelector("html");    
+document.body.style.padding = "10px";    
+    
+function update(bgColor, textColor) {    
+  html.style.backgroundColor = bgColor;     
+  html.style.color = textColor;     
+}     
+    
+select.addEventListener("change", () =>      
+  select.value === "black"  //conditie        
+    ? update("black", "white")    //true doe dit   
+    : update("white", "black"),  // false doe dit   
+);     
 
 ### Combi voorbeelden
-> if ((x === 5 || y > 3 || z <= 10) && (loggedIn || userName === "Steve")) {
->   // run the code
-> }
+> if ((x === 5 || y > 3 || z <= 10) && (loggedIn || userName === "Steve")) {    
+>   // run the code    
+> }    
 > Executes the code inside only if both OR statements return true
 
 ## Switch Statements
 Sets a variable to a certain choice of value or print out a particular statement depending on a condition.    
-Looks through several choices until they find a match then execute the block scope
+Looks through several choices until they find a match then execute the block scope    
+Keywords; switch, case, default
 
-> switch (expression) {
->   case choice1:
->     // run this code
->     break;
+> switch (expression or value) {    
+>   case choice1:    
+>     // run this code if true    
+>     break; als boven waar is stopt methode en gaat door naar code buiten block scope hier anders gaat ie door   
+    
+>   case choice2:    
+>     // run this code instead    
+>     break;    
+    
+>   // include as many cases as you like    
+    
+>   default: (optional)   
+>     // actually, just run this code if no matches above were made     
+>     break; (not necessary/mute because there is no code after default)   
+> }    
 
->   case choice2:
->     // run this code instead
->     break;
+**Example**    
+> const select = document.querySelector("select");    
+> const para = document.querySelector("p");    
+>     
 
->   // include as many cases as you like
+> select.addEventListener("change", setWeather);    
 
->   default:
->     // actually, just run this code
->     break;
-> }
+
+> function setWeather() {    
+>   const choice = select.value;    
+
+>   switch (choice) {    
+>     case "sunny":    
+>       para.textContent =    
+>         "It is nice and sunny outside today. Wear shorts! Go to the beach, or the park, and get an ice cream.";    
+>       break;    
+>     case "rainy":    
+>       para.textContent =
+>         "Rain is falling outside; take a rain coat and an umbrella, and don't stay out for too long.";    
+>       break;    
+>     case "snowing":    
+>       para.textContent =
+>         "The snow is coming down — it is freezing! Best to stay in with a cup of hot chocolate, or go build a snowman.";    
+>       break;    
+>     case "overcast":    
+>       para.textContent =
+>         "It isn't raining, but the sky is grey and gloomy; it could turn any minute, so take a rain coat just in case.";    
+>       break;    
+>     default:    
+>       para.textContent = "";    
+>   }    
+> }    
+
+#Looping code
+Used mostly on collection of items
+* Array
+* Set
+* Map
+
+##for...of    
+(const assignedVariabel of collectionVariabel ) {    
+run this code;    
+}    
+  
+Pak het eerste item in collectionVariabel. Stop deze in assignedVariable and then run the code between the curly braces {} on it doe hetzelfde met het volgende item in collectionVariabel tot je het einde van de collectie behaalt.    
+
+## map()
+often used with function expressions
+
+
 
 
 
