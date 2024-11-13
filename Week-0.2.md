@@ -1,13 +1,12 @@
 # What is JavaScript
 
-***
 JS - scripting of progammeertaal voor complexe dynamische features on web pages
 
 **Functional JS:**
 Application Programming Interfaces (APIs) - Ready made sets of code building block that allow you to implent programms. het voorwerk is al gedaan
 
 **Browser APIs**
-built in to web browsers and can expose data
+built in to web browsers and can expose data    
 DOM API applying styles and manipulate html and css
 Geolocation API retrieves geo info
 Canvas +WebGL creat animated graphics
@@ -42,7 +41,7 @@ it is transformed into another form before they are run by the computer
 _JS can be both_
 
 ### Dynamic code
-ability to update a code with new information and cirmustances 
+ability to update a code with new information and cirmustances     
 **server side** --> new content pulled from database
 **client side** --> new content inside browser (new html css etc)
 
