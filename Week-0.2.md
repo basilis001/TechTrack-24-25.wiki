@@ -179,16 +179,12 @@ const joined = `${one}${two}`;
 console.log(joined); // "Hello, how are you?"
 readable
 
-### Convert
-Number() - converts to a number is possible
-String() - converts to a string
-split() method - separate big raw data string into useful form
-
 ### Conditionals
 runs code selectively depending on it's condition
 true/ false
 
-### String Methods
+
+## String Methods
 **length property**
 naamVariabele.length;  - find the length of a string 
 
@@ -227,6 +223,11 @@ replace method
 returns a new string
 initialise the string again (let) or update in new string (const)
 
+### Convert
+Number() - converts to a number is possible
+String() - converts to a string
+split() method - separate big raw data string into useful form string to array
+
 # Arrays
 * Like a list
 * One object with [multiple values]
@@ -260,6 +261,7 @@ pop() methode - removes last item; returns last item (want to store it in a new 
 shift() methode - removes first item
 splice() methode - removes with index, tell it where to remove and how many
 
+
 ### Loops
 Allows you to keep running a block of code over and over until x condition is met
 
@@ -277,6 +279,8 @@ function isLong(city) {
 const cities = ["London", "Liverpool", "Totnes", "Edinburgh"];
 const longer = cities.filter(isLong);
 console.log(longer); // [ "Liverpool", "Edinburgh" ]
+**join() method** - array to string, specify separators
+**toString() method **array to string simpler but more limits than join, separated by comma
 
 
 
