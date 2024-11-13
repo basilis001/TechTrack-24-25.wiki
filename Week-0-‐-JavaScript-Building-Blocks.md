@@ -153,8 +153,54 @@ run this code;
   
 Pak het eerste item in collectionVariabel. Stop deze in assignedVariable and then run the code between the curly braces {} on it doe hetzelfde met het volgende item in collectionVariabel tot je het einde van de collectie behaalt.    
 
-## map()
-often used with function expressions
+## map() method
+* often used with function expressions
+* runs a function on items in a collection and returns a new collection with new values. 
+* Leaves original collection as is    
+const arr = [1, 2, 3];    
+const doubled = arr.map(num => num * 2);      
+console.log(doubled); // Prints: [2, 4, 6]
+
+## filter() methode 
+* often used with function expressions
+* test if a conditional is met (and create new array with only the items that match)    
+- run a function on items with a condition and create new array with items that met the conditional    
+
+function lCat(cat) {    
+  return cat.startsWith("L");     
+}    
+    
+const cats = ["Leopard", "Serval", "Jaguar", "Tiger", "Caracal", "Lion"];    
+    
+const filtered = cats.filter(lCat);    
+     
+console.log(filtered);     
+// [ "Leopard", "Lion" ]    
+
+**with function expression**
+const cats = ["Leopard", "Serval", "Jaguar", "Tiger", "Caracal", "Lion"];    
+     
+const filtered = cats.filter((cat) => cat.startsWith("L"));     
+console.log(filtered);      
+// [ "Leopard", "Lion" ]     
+
+### for 
+* standard loop
+* doesn't need a collection    
+for (initializer; condition; final-expression) {    
+  // code to run    
+}  
+mijn woorden
+* An initializer — een start variabel die zal oplopen. Deze houdt bij hoe vaak de loop code has run
+* A condition — Geeft aan wanneer de loop moet stoppen. Deze test het huidige aantal tegen zijn aantal(stopwaarde) This is generally an expression featuring a comparison operator, a test to see if the exit condition has been met.
+* A final-expression — this is always evaluated (or run) each time the loop has gone through a full iteration. It usually serves to increment (or in some cases decrement) the counter variable, to bring it closer to the point where the condition is no longer true.
+
+mdn
+* An initializer — this is usually a variable set to a number, which is incremented to count the number of times the loop has run. It is also sometimes referred to as a counter variable.
+* A condition — this defines when the loop should stop looping. This is generally an expression featuring a comparison operator, a test to see if the exit condition has been met.
+* A final-expression — this is always evaluated (or run) each time the loop has gone through a full iteration. It usually serves to increment (or in some cases decrement) the counter variable, to bring it closer to the point where the condition is no longer true.
+* Some curly braces that contain a block of code — this code will be run each time the loop iterates.
+
 
 
 
