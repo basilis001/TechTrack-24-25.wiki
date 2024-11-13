@@ -63,61 +63,61 @@ To think like a programmer means to know how to apply the syntax to solve proble
 
 
 # Variabele 
-naam container voor een waarde
-In de taal hebben we het altijd over "de waarde" van een variabele
+Naam van container voor een waarde    
+In de taal hebben we het altijd over "de waarde" van een variabele    
 
-**Containers types**
-**let**; (container en)waarde is (later) aanpasbaar
-**const**; (container)waarde niet aanpasbaar
-**var**; oud en error prone
+**Containers types**    
+**let**; (container en)waarde is (later) aanpasbaar    
+**const**; (container)waarde niet aanpasbaar    
+**var**; oud en error prone    
+    
+**Initialiseren**    
+lower camel case, intitutive, case sensitive, no syntax vocab    
+container aanmaken: let naamVariabele;     
+    
+**Declareren**    
+waarde aangeven: naamVariabele = waarde;    
 
-**Initialiseren**
-lower camel case, intitutive, case sensitive, no syntax vocab
-container aanmaken: let naamVariabele; 
-
-**Declareren**
-waarde aangeven: naamVariabele = waarde;
-
-kort: let/const naamVariabele = waarde;
+kort: let/const naamVariabele = waarde;    
 
 ## **Constante**
-Een constante moet gelijk geïnitialiseerd worden als deze gedeclareerd is
-const naamVariabele = waarde;
+Een constante moet gelijk geïnitialiseerd worden als deze gedeclareerd is    
+const naamVariabele = waarde;    
 
-Binnenkant van de initialisering kan geupdate worden, onttrokken worden en bijgevuld worden.
-_**De verwijzing(waarde) blijft altijd hetzelfde**_
+Binnenkant van de initialisering kan geupdate worden, onttrokken worden en bijgevuld worden.    
+_**De verwijzing(waarde) blijft altijd hetzelfde**_    
 
-Gebruik altijd const tenzij het niet kan. Pak dan let.(waarde moer veranderd worden)
+Gebruik altijd const tenzij het niet kan. Pak dan let.(waarde moer veranderd worden)    
 
 
-## **Variable (value) types**
-Waardes in de containers
-Typeof - Operator to get data type
+## **Variable (value) types**    
+Waardes in de containers    
+Typeof - Operator to get data type    
 
-**Numbers **
-* integer 
-* decimal
-* floats
+* **Numbers **    
+> * integer 
+> * decimal
+> * floats
 
-**Booleans**
-* test a condition
-* true/false, operators
+* **Booleans**
+> * test a condition
+> * true/false, operators
 
-**Strings**
-* text
-* inside ""/''/
+* **Strings**
+> * text
+> * inside ""/''/
 
-**Arrays**
-One object with [multiple values]
-Acces them: naamVariabele[locatie obv indexwaarde];
-indexed: 0
+* **Arrays**
+> One object with [multiple values]    
+> Acces them: naamVariabele[locatie obv indexwaarde];
+> indexed: 0
 
-**Objects**
-Block code that models a real object. It's information/data is stored inside
-Retrieve data: naamVariabele.propertieName
+* **Objects**
+> Block code that models a real object. It's information/data is stored inside    
+> Retrieve data: naamVariabele.propertieName    
 
 vb:
-let dog = { name: "Spot", breed: "Dalmatian" };
+let dog = { name: "Spot", breed: "Dalmatian" };    
 
 ### **methods**
 -functions stored inside objects
@@ -126,63 +126,64 @@ let dog = { name: "Spot", breed: "Dalmatian" };
 -basically variables stored inside objects
 
 # Functions
-reusable block code
-keyword: function
-te herkenen aan curly brackets
+* reusable block code
+* keyword: function
+* te herkenen aan curly brackets
 
 ### **Functies maken**
-function nameFunction() {
- code function};
+function nameFunction() {    
+ code function};    
 
 ### **Functies aanroepen**
 nameFunction()
 
 
 # Operators
-**Arithmetic**
-+ toevoegen
-- onttrekken
-* vermenigvuldig 
-/ verdelen
- 
-**Compound assignment lalala**
-=
+* **Arithmetic**
+> + toevoegen    
+> - onttrekken
+> * vermenigvuldig 
+> / verdelen
+>  
+* **Compound assignment lalala**
+> =
 
-**Comparison**
-=== helemaal gelijk
-!== niet gelijk
-< kleiner dan
-> groter dan
+* **Comparison**
+> === helemaal gelijk
+> !== niet gelijk
+> < kleiner dan
+> > groter dan
 
 
 # Strings
-represent text
-inside ' ' / " " 
-line break code: /n
+represent text    
+inside ' ' / " "     
+line break code: /n        
+
 **join strings together** 
 with +
 les readable option
 
 ### **template literals**
-respects line breaks in source code
+respects line breaks in source code    
 
-**embed var or expression in them**
-inside ${ }
-const name = "Chris";
-const greeting = `Hello, ${name}`;
-console.log(greeting); // "Hello, Chris"
+**embed var or expression in them**    
+inside ${ }    
+const name = "Chris";    
+const greeting = `Hello, ${name}`;    
+console.log(greeting); // "Hello, Chris"    
 
-**join strings together** 
-inside ` ` 
-const one = "Hello, ";
-const two = "how are you?";
-const joined = `${one}${two}`;
-console.log(joined); // "Hello, how are you?"
-readable
+**join strings together**     
+inside ` `     
+const one = "Hello, ";    
+const two = "how are you?";    
+const joined = `${one}${two}`;    
+console.log(joined); // "Hello, how are you?"    
+readable    
 
 ### Conditionals
-runs code selectively depending on it's condition
-true/ false
+runs code selectively depending on it's condition    
+true/ false    
 
 
 ## String Methods
