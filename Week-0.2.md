@@ -160,6 +160,7 @@ inside ' ' / " "
 line break code: /n
 **join strings together** 
 with +
+les readable option
 
 ### **template literals**
 respects line breaks in source code
@@ -176,10 +177,12 @@ const one = "Hello, ";
 const two = "how are you?";
 const joined = `${one}${two}`;
 console.log(joined); // "Hello, how are you?"
+readable
 
 ### Convert
 Number() - converts to a number is possible
 String() - converts to a string
+split() method - separate big raw data string into useful form
 
 ### Conditionals
 runs code selectively depending on it's condition
@@ -225,10 +228,10 @@ returns a new string
 initialise the string again (let) or update in new string (const)
 
 # Arrays
-Like a list
-One object with [multiple values]
-You can acces and use values within to change the list or get other output
-w/o we'd have to store each value in a different variable
+* Like a list
+* One object with [multiple values]
+* You can acces and use values within to change the list or get other output
+* w/o we'd have to store each value in a different variable
 
 **Stored **
 in between brackets and seperated by comma's [, , ,]
@@ -239,8 +242,44 @@ multidimensional array - array inside an array
 **Acces**
 naamVariabele[indexlocatie]
 naamVariabele[indexlocatiehoofd][indexlocatiesub]
+
 **Modify**
 naamVariabele[indexlocatie]=value
+
+## **Array Methods**
+onwhat.method(what)
+
+Find index - indexOf() method
+
+### Adding items
+push() method - pushes them at the end --> returns: new length
+unshift() method - adds them at start
+
+### Remove items
+pop() methode - removes last item; returns last item (want to store it in a new var?)
+shift() methode - removes first item
+splice() methode - removes with index, tell it where to remove and how many
+
+### Loops
+Allows you to keep running a block of code over and over until x condition is met
+
+**for..of statement** - acces each item in an array to run script on --> returns values and modifies array
+
+**map() method** - run a function on items in an array and return new array. Leaves original array as is
+const arr = [1, 2, 3];
+const doubled = arr.map(num => num * 2);
+console.log(doubled); // Prints: [2, 4, 6]
+
+**filter() methode** - run a function and create new array after conditional is met
+function isLong(city) {
+  return city.length > 8;
+}
+const cities = ["London", "Liverpool", "Totnes", "Edinburgh"];
+const longer = cities.filter(isLong);
+console.log(longer); // [ "Liverpool", "Edinburgh" ]
+
+
+
 
 
 ## Events
@@ -259,8 +298,9 @@ guessSubmit.addEventListener("click", checkGuess);
 ### Loops
 Allows you to keep running a block of code over and over until x condition is met
 
-**for..of**
-get each item in an array to run script on
+**for..of statement** - acces each item in an array to run script on --> returns values
+
+map() method - run a function on items in an array and return new array 
 
 
 
