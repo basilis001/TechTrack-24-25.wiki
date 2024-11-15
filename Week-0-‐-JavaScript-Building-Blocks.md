@@ -31,7 +31,7 @@ Any value that is not false, undefined, null, 0, NaN, or an empty string ('') ac
 >   childsAllowance = 5;    
 > }    
 Notabene; het variabel heeft geen value van false(boolean) the hebben. Elke andere value voldoet.
-
+    
 ### Nesten
 if...else statement mag je ook in if...else statements(' block codes) gebruiken.    
 Zo werkt elke statement onafhankelijk van elkaar (dit is goede herbruikbare code??)
@@ -48,8 +48,8 @@ Alle operators kunnen gecombineerd worden
 ### **Logical**   
 * && — AND; zorgt ervoor dat je meerdere condities aan een statement kan meegeven die allemaal hetzelfde resultaat moeten geven(true/false) wil de statement een true teruggeven
 * || — OR; zorgt ervoor dat je meerdere condities aan een statement kan meegeven waarvan minstens een waar moet zijn zodat de conditie behaalt word (true)
-* ! - NOT; tegenwerken van een expression
-
+* ! - NOT; tegenwerken van een expression    
+    
 > if (!(iceCreamVanOutside || houseStatus === "on fire")) {    
 >   console.log("Probably should just stay in then.");    
 > } else {    
@@ -87,8 +87,9 @@ select.addEventListener("change", () =>
 > Executes the code inside only if both OR statements return true
 
 ## Switch Statements
-Sets a variable to a certain choice of value or print out a particular statement depending on a condition.    
-Looks through several choices until they find a match then execute the block scope    
+- Sets a variable to a certain choice of value or print out a particular statement depending on a condition.    
+- Looks through several choices until they find a match then execute the block scope    
+    
 Keywords; switch, case, default
 
 > switch (expression or value) {    
@@ -145,14 +146,62 @@ Used mostly on collection of items
 * Array
 * Set
 * Map
+      
+## for 
+* standard loop
+* doesn't need a collection    
+for (initialiser; condition; final-expression) {    
+  // code to run    
+}     
+mijn woorden
+for (let i = 1; i < 10; i++) 
+* An initialiser — een start variabel met een waarde (die zal oplopen). Houdt bij hoe vaak de loop is geweest
+* A condition — Geeft aan wanneer de loop moet stoppen. Deze test steeds momentwaarde tegen zijn aantal(stopwaarde)
+* A final-expression — zorgt dat de startwaarde steeds dichterbij de stopwaarde komt (bv loopt af of op) na  elke loop iteratie totdat ie de conditie voorbij is en stopt. 
 
+mdn
+* An initializer — this is usually a variable set to a number, which is incremented to count the number of times the loop has run. It is also sometimes referred to as a counter variable.
+* A condition — this defines when the loop should stop looping. This is generally an expression featuring a comparison operator, a test to see if the exit condition has been met.
+* A final-expression — this is always evaluated (or run) each time the loop has gone through a full iteration. It usually serves to increment (or in some cases decrement) the counter variable, to bring it closer to the point where the condition is no longer true.
+* Some curly braces that contain a block of code — this code will be run each time the loop iterates.
+
+   
 ##for...of    
 (const assignedVariabel of collectionVariabel ) {    
 run this code;    
 }    
   
-Pak het eerste item in collectionVariabel. Stop deze in assignedVariable and then run the code between the curly braces {} on it doe hetzelfde met het volgende item in collectionVariabel tot je het einde van de collectie behaalt.    
+Pak het eerste item in collectionVariabel. Stop deze in assignedVariable and then run the code between the curly braces {} on it doe hetzelfde met het volgende item in collectionVariabel tot je het einde van de collectie behaalt.  
+Loop doet 
+for (let i = 0; i < collectionVariabele.length; i++) {        
+  console.log(cats[i]);    
+}     
+     
+ 
 
+## filter() methode 
+* often used with function expressions
+* test if a conditional is met (and create new array with only the items that match)    
+- run a function on items with a condition and create new array with items that met the conditional    
+
+> function lCat(cat) {    
+>   return cat.startsWith("L");     
+> }    
+>     
+> const cats = ["Leopard", "Serval", "Jaguar", "Tiger", "Caracal", "Lion"];    
+>     
+> const filtered = cats.filter(lCat);    
+>      
+> console.log(filtered);     
+> // [ "Leopard", "Lion" ]    
+
+### function expression**
+> const cats = ["Leopard", "Serval", "Jaguar", "Tiger", "Caracal", "Lion"];    
+>      
+> const filtered = cats.filter((cat) => cat.startsWith("L"));     
+> console.log(filtered);      
+> // [ "Leopard", "Lion" ]    
+    
 ## map() method
 * often used with function expressions
 * runs a function on items in a collection and returns a new collection with new values. 
@@ -161,45 +210,39 @@ const arr = [1, 2, 3];
 const doubled = arr.map(num => num * 2);      
 console.log(doubled); // Prints: [2, 4, 6]
 
-## filter() methode 
-* often used with function expressions
-* test if a conditional is met (and create new array with only the items that match)    
-- run a function on items with a condition and create new array with items that met the conditional    
-
-function lCat(cat) {    
-  return cat.startsWith("L");     
-}    
+***
     
-const cats = ["Leopard", "Serval", "Jaguar", "Tiger", "Caracal", "Lion"];    
-    
-const filtered = cats.filter(lCat);    
      
-console.log(filtered);     
-// [ "Leopard", "Lion" ]    
+_**Dit voorbeeld laat zien hoe je voor een goede textformat (lees:zin) zorgt als je door een collectie heen loopt **_
 
-**with function expression**
-const cats = ["Leopard", "Serval", "Jaguar", "Tiger", "Caracal", "Lion"];    
-     
-const filtered = cats.filter((cat) => cat.startsWith("L"));     
-console.log(filtered);      
-// [ "Leopard", "Lion" ]     
+const cats = ["Pete", "Biggles", "Jasmine"];
 
-### for 
-* standard loop
-* doesn't need a collection    
-for (initializer; condition; final-expression) {    
-  // code to run    
-}  
-mijn woorden
-* An initializer — een start variabel die zal oplopen. Deze houdt bij hoe vaak de loop code has run
-* A condition — Geeft aan wanneer de loop moet stoppen. Deze test het huidige aantal tegen zijn aantal(stopwaarde) This is generally an expression featuring a comparison operator, a test to see if the exit condition has been met.
-* A final-expression — this is always evaluated (or run) each time the loop has gone through a full iteration. It usually serves to increment (or in some cases decrement) the counter variable, to bring it closer to the point where the condition is no longer true.
+let myFavoriteCats = "My cats are called ";
 
-mdn
-* An initializer — this is usually a variable set to a number, which is incremented to count the number of times the loop has run. It is also sometimes referred to as a counter variable.
-* A condition — this defines when the loop should stop looping. This is generally an expression featuring a comparison operator, a test to see if the exit condition has been met.
-* A final-expression — this is always evaluated (or run) each time the loop has gone through a full iteration. It usually serves to increment (or in some cases decrement) the counter variable, to bring it closer to the point where the condition is no longer true.
-* Some curly braces that contain a block of code — this code will be run each time the loop iterates.
+for (let i = 0; i < cats.length; i++) {
+  if (i === cats.length - 1) {
+    // We are at the end of the array
+    myFavoriteCats += `and ${cats[i]}.`;
+  } else {
+    myFavoriteCats += `${cats[i]}, `;
+  }
+}
+
+console.log(myFavoriteCats); // "My cats are called Pete, Biggles, and Jasmine."
+
+
+### Exit loop with break
+Gebruik break statement om een loop uit te komen
+Als de conditie gevonden is in de collectie stopt de block scope
+
+
+
+
+
+
+
+
+
 
 
 
