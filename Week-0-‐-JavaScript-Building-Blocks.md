@@ -146,20 +146,25 @@ Used mostly on collection of items
 * Array
 * Set
 * Map
-      
+       
+* An initialiser — een start variabel met een waarde (die zal oplopen). Houdt bij hoe vaak de loop is geweest
+* A condition — Geeft aan wanneer de loop moet stoppen. Deze test steeds momentwaarde tegen zijn aantal(stopwaarde)
+* A final-expression — zorgt dat de startwaarde steeds dichterbij de stopwaarde komt (bv loopt af of op) na  elke loop iteratie totdat ie de conditie voorbij is en stopt.     
+    
+as with all loops — you must make sure that the initializer is incremented or, depending on the case, decremented, so the condition eventually becomes false. If not, the loop will go on forever,       
+           
 ## for 
 * standard loop
 * doesn't need a collection    
 for (initialiser; condition; final-expression) {    
   // code to run    
 }     
-mijn woorden
+     
+**mijn woorden**
 for (let i = 1; i < 10; i++) 
-* An initialiser — een start variabel met een waarde (die zal oplopen). Houdt bij hoe vaak de loop is geweest
-* A condition — Geeft aan wanneer de loop moet stoppen. Deze test steeds momentwaarde tegen zijn aantal(stopwaarde)
-* A final-expression — zorgt dat de startwaarde steeds dichterbij de stopwaarde komt (bv loopt af of op) na  elke loop iteratie totdat ie de conditie voorbij is en stopt. 
 
-mdn
+
+**mdn**
 * An initializer — this is usually a variable set to a number, which is incremented to count the number of times the loop has run. It is also sometimes referred to as a counter variable.
 * A condition — this defines when the loop should stop looping. This is generally an expression featuring a comparison operator, a test to see if the exit condition has been met.
 * A final-expression — this is always evaluated (or run) each time the loop has gone through a full iteration. It usually serves to increment (or in some cases decrement) the counter variable, to bring it closer to the point where the condition is no longer true.
@@ -231,14 +236,56 @@ for (let i = 0; i < cats.length; i++) {
 console.log(myFavoriteCats); // "My cats are called Pete, Biggles, and Jasmine."
 
 
-### Exit loop with break
+### Exit loop with **_break_**
 Gebruik break statement om een loop uit te komen
 Als de conditie gevonden is in de collectie stopt de block scope
 
+### Skipping with **_continue_**
+- skips to the next iteration of the loop
 
+## While
+> initializer    
+> while (condition) {     
+>   // code to run    
+      
+>   final-expression     
+> }     
 
+- Initializer set before the loop otherwise you can't test it's condition 
+- final expression is inside the loop after code 
+- conditie binnen de haakjes
+         
+> const cats = ["Pete", "Biggles", "Jasmine"];         
+           
+> let myFavoriteCats = "My cats are called ";          
+         
+> let i = 0;         
+          
+> while (i < cats.length) {            
+>   if (i === cats.length - 1) {         
+>     myFavoriteCats += `and ${cats[i]}.`;          
+>   } else {          
+>     myFavoriteCats += `${cats[i]}, `;            
+>   }          
+           
+>   i++;          
+> }           
+             
+> console.log(myFavoriteCats); // "My cats are called Pete, Biggles, and Jasmine."           
+        
 
-
+##Do..while
+initializer        
+do {         
+  // code to run           
+        
+  final-expression            
+} while (condition)      
+                  
+1. - loop is always executed at least once.
+2. - condition comes after the code
+3. - while is outside loop
+4. - do we need to run it again
 
 
 
